@@ -1,0 +1,10 @@
+allowBuilds:
+  esbuild: true
+  msw: true
+  sharp: true
+  workerd: true
+onlyBuiltDependencies:
+  - esbuild
+  - workerd
+  - sharp
+  - msw

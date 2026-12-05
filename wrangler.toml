@@ -1,7 +1,7 @@
 name = "pb"
 compatibility_date = "2025-04-24"
 
-workers_dev = false
+workers_dev = true
 main = "worker/index.ts"
 
 [[rules]]
@@ -26,22 +26,17 @@ enabled = true
 # lines below are what you should modify
 #----------------------------------------
 
-[[routes]]
-# Refer to https://developers.cloudflare.com/workers/wrangler/configuration/#routes
-pattern = "shz.al"
-custom_domain = true
-
 [[kv_namespaces]]
 binding = "PB"  # do not touch this
-id = "435f8959b9de485ea48751ba557d90f5"  # id of your KV namespace
+id = "618d19e65d0b476d861f851c6a1393de"  # id of your KV namespace
 
 [[r2_buckets]]
 binding = "R2"  # do not touch this
-bucket_name = "pb-shz-al"  # bucket name of your R2 bucket
+bucket_name = "pb-files"  # bucket name of your R2 bucket
 
 [vars]
 # must be consistent with your routes
-DEPLOY_URL = "https://shz.al"
+DEPLOY_URL = "https://pb.bilibili-xigua.workers.dev"
 
 # url to repo, displayed in the index page
 REPO = "https://github.com/SharzyL/pastebin-worker"
