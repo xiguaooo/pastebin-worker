@@ -35,7 +35,7 @@
                             "@vitejs/plugin-react":  "^6.0.3",
                             "@vitest/coverage-istanbul":  "4.1.10",
                             "eslint":  "^10.7.0",
-                            "jsdom":  "^29.1.1",
+                            "jsdom":  "^31.0.1",
                             "msw":  "^2.15.0",
                             "prettier":  "^3.9.5",
                             "toml":  "^4.1.1",
